@@ -1,1 +1,4 @@
 git clone : sirve para clonar un repositorio remoto a la computadora local
+
+git commit -m : "sirve para guardar los cambios en el repositorio local con un mensaje que se describe en que se trabajo"
+
