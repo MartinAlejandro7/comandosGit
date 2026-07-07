@@ -2,3 +2,8 @@ git clone : sirve para clonar un repositorio remoto a la computadora local
 
 git commit -m : "sirve para guardar los cambios en el repositorio local con un mensaje que se describe en que se trabajo"
 
+git push : sirve para enviar los cambios del repositorio local al repositorio remoto 
+
+git status : sirve para saber el estado de los archivos, UNTRACKED O STAGING AREA 
+
+git add : sirve para agregar archivos ANTRACKED y modificarlos al STAGING AREA 
