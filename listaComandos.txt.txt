@@ -1,0 +1,1 @@
+git clone : sirve para clonar un repositorio remoto a la computadora local
